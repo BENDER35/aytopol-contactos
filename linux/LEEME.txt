@@ -1,0 +1,41 @@
+# aytopol Contactos — Linux / macOS
+
+## Requisitos
+Java 17 o superior. Comprueba con:
+
+```bash
+java -version
+```
+
+Si no lo tienes:
+- Debian/Ubuntu: `sudo apt install openjdk-17-jre`
+- Fedora: `sudo dnf install java-17-openjdk`
+- macOS (Homebrew): `brew install openjdk@17`
+
+## Uso rápido
+```bash
+./aytopol --help
+./aytopol search sac
+./aytopol search cultura --district Norte
+./aytopol people --party PSOE
+./aytopol show policia-central
+./aytopol list --category Seguridad --json
+```
+
+Si el lanzador no tiene permisos de ejecución:
+```bash
+chmod +x aytopol
+```
+
+También puedes ejecutar directamente el JAR:
+```bash
+java -jar aytopolContactos.jar search sac
+```
+
+## Datos
+Los datos oficiales van incrustados en el JAR. Para actualizarlos sin
+recompilar, descarga los CSV actualizados y usa:
+
+```bash
+./aytopol list --data-dir ./data
+```
